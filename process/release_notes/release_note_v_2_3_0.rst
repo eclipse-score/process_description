@@ -101,7 +101,7 @@ Improvements
 - Remove "comp fulfils" link from building blocks view by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/881
 - Correct description of source code link by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/883
 - Update gd_req__arch_attr_fulfils shall -> should by @RolandJentschETAS in https://github.com/eclipse-score/process_description/pull/884
-* Add draft status to safety analysis by @PandaeDo in https://github.com/eclipse-score/process_description/pull/885
+- Add draft status to safety analysis by @PandaeDo in https://github.com/eclipse-score/process_description/pull/885
 - standards references formatting fix by @pahmann in https://github.com/eclipse-score/process_description/pull/860
 - Update dependency score_docs_as_code to v8.7.0 by @eclipse-score-bot in https://github.com/eclipse-score/process_description/pull/868
 - Align doc_tool version attributes with docs-as-code metamodel (#811) by @PandaeDo in https://github.com/eclipse-score/process_description/pull/870
@@ -109,6 +109,7 @@ Improvements
 - Add examples to improvement process by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/872
 - Tailor out confirmation review requirements by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/873
 - Update requirement validity description by @pahmann in https://github.com/eclipse-score/process_description/pull/874
+- Require valid link targets for reqs and tests by @PandaeDo in https://github.com/eclipse-score/process_description/pull/864
 - Update dependency score_docs_as_code to v8.6.0 by @eclipse-score-bot in https://github.com/eclipse-score/process_description/pull/848
 - Fixes to tool qualification template and checklist by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/855
 - Tool Mgt require Version check by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/856
