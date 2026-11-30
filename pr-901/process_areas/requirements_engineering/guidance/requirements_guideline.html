@@ -648,7 +648,7 @@
                   
   <section id="guideline">
 <h1>Guideline<a class="headerlink" href="#guideline" title="Link to this heading">#</a></h1>
-<div class="need_container docutils container" id="SNCB-9ca3aaa2">
+<div class="need_container docutils container" id="SNCB-a57f4429">
 <div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_gd_guidl table" id="gd_guidl__req_engineering">
 <tbody>
 <tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
@@ -822,10 +822,13 @@
 <tr class="need row-odd"><td class="needs_title"><p>Requirements linkage security</p></td>
 <td class="needs_id"><p><a class="reference internal" href="requirements_process_reqs.html#gd_req__req_linkage_security">gd_req__req_linkage_security</a></p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>Requirement check: suspicious</p></td>
+<tr class="need row-even"><td class="needs_title"><p>Requirements linkage status</p></td>
+<td class="needs_id"><p><a class="reference internal" href="requirements_process_reqs.html#gd_req__req_linkage_status">gd_req__req_linkage_status</a></p></td>
+</tr>
+<tr class="need row-odd"><td class="needs_title"><p>Requirement check: suspicious</p></td>
 <td class="needs_id"><p><a class="reference internal" href="requirements_process_reqs.html#gd_req__req_suspicious">gd_req__req_suspicious</a></p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>Requirements validity</p></td>
+<tr class="need row-even"><td class="needs_title"><p>Requirements validity</p></td>
 <td class="needs_id"><p><a class="reference internal" href="requirements_process_reqs.html#gd_req__req_validity">gd_req__req_validity</a></p></td>
 </tr>
 </tbody>
@@ -995,13 +998,17 @@ It is not recommended to use validity attribute for the component requirements,
 as these are expected to be developed based on feature requirements in sync and during
 small implementation cycles.</p>
 <p>If an existing requirement needs to be reworked for the new function it will be split in two.
-The requirement with the old specification will be valid_until the milestone before the
-new function is planned and the requirement with the new specification is valid_from the planned milestone.</p>
+The requirement with the old specification will be valid_until the milestone in which the
+new function is planned (valid_until excludes this milestone) and the requirement with the new
+specification is valid_from the same milestone (valid_from includes it). So exactly one of both
+requirements is valid in each milestone. The old requirement keeps status valid, as it is still in
+force for the earlier releases. Once its valid_until milestone is reached, it may be deleted from the
+main branch (see <a class="reference internal" href="requirements_process_reqs.html#gd_req__req_release_scope" title="gd_req__req_release_scope"><em class="xref need">Requirement release scope</em></a>).</p>
 </section>
 </section>
 <section id="tailoring">
 <h2>Tailoring<a class="headerlink" href="#tailoring" title="Link to this heading">#</a></h2>
-<div class="need_container docutils container" id="SNCB-46f62768">
+<div class="need_container docutils container" id="SNCB-d5978729">
 <div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_gd_guidl table" id="gd_guidl__req_tailored">
 <tbody>
 <tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
