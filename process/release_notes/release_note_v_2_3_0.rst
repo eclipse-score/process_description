@@ -87,6 +87,8 @@ The process model contains
 Improvements
 ------------
 
+- Update dependency score_docs_as_code to v9.2.0 by @eclipse-score-bot in https://github.com/eclipse-score/process_description/pull/903
+- Release Notes v2.3.0 planned for score v1.0 by @masc2023 in https://github.com/eclipse-score/process_description/pull/901
 - chore(bazel): Remove Java 17 pins for docs by @AlexanderLanin in https://github.com/eclipse-score/process_description/pull/886
 - Update dependency score_docs_as_code to v9.1.1 by @eclipse-score-bot in https://github.com/eclipse-score/process_description/pull/887
 - add initial version of technical workflows and pilot example by @masc2023 in https://github.com/eclipse-score/process_description/pull/876
