@@ -79,21 +79,21 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_5425
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_5426
        :id: std_req__iso26262__management_5426
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: management_5427
        :id: std_req__iso26262__management_5427
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_5431
@@ -114,14 +114,14 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_5433
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_5434
        :id: std_req__iso26262__management_5434
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_5435
@@ -142,7 +142,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_5451
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: management_5461
@@ -163,7 +163,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6422
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_6423
@@ -177,7 +177,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6424
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_6431
@@ -240,7 +240,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6455
        :status: valid
        :version: 1
-       :tags: n/a
+       :tags: ok
 
 
     .. std_req:: management_6456
@@ -282,7 +282,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6464
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: management_6465
@@ -352,14 +352,14 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6482
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_6491
        :id: std_req__iso26262__management_6491
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: management_6492
@@ -373,42 +373,42 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_6493
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_64101
        :id: std_req__iso26262__management_64101
        :status: valid
        :version: 1
-       :tags: open
+       :tags: recommendation
 
 
     .. std_req:: management_64102
        :id: std_req__iso26262__management_64102
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: management_64103
        :id: std_req__iso26262__management_64103
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: management_64104
        :id: std_req__iso26262__management_64104
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: management_64105
        :id: std_req__iso26262__management_64105
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: management_64111
@@ -541,7 +541,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_64132
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: management_64133
@@ -562,7 +562,7 @@ Part 2: Management of functional safety
        :id: std_req__iso26262__management_64135
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
 * Workproducts
@@ -570,7 +570,6 @@ Part 2: Management of functional safety
        :id: std_wp__iso26262__management_551
        :status: valid
        :version: 1
-       :tags: open
 
 
     .. std_wp:: management_552
@@ -777,7 +776,7 @@ Part 6: Product development at the software level
        :id: std_req__iso26262__software_541
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
      .. std_req:: software_542
@@ -791,7 +790,7 @@ Part 6: Product development at the software level
        :id: std_req__iso26262__software_543
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
      .. std_req:: software_641
@@ -889,7 +888,7 @@ Part 6: Product development at the software level
        :id: std_req__iso26262__software_747
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
      .. std_req:: software_748
@@ -903,7 +902,7 @@ Part 6: Product development at the software level
        :id: std_req__iso26262__software_749
        :status: valid
        :version: 1
-       :tags: n/a
+       :tags: ok
 
 
      .. std_req:: software_7410
@@ -973,7 +972,7 @@ Part 6: Product development at the software level
        :id: std_req__iso26262__software_845
        :status: valid
        :version: 1
-       :tags: action
+       :tags: recommendation
 
 
      .. std_req:: software_941
@@ -1390,21 +1389,21 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_8412
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_8413
        :id: std_req__iso26262__support_8413
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_8414
        :id: std_req__iso26262__support_8414
        :status: valid
        :version: 1
-       :tags: deviation
+       :tags: ok
 
 
     .. std_req:: support_8421
@@ -1418,70 +1417,67 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_8422
        :status: valid
        :version: 1
-       :tags: ok
+       :tags: recommendation
 
 
     .. std_req:: support_8431
        :id: std_req__iso26262__support_8431
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_8432
        :id: std_req__iso26262__support_8432
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_8441
        :id: std_req__iso26262__support_8441
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: support_8442
        :id: std_req__iso26262__support_8442
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_8451
        :id: std_req__iso26262__support_8451
        :status: valid
        :version: 1
-       :tags: open
 
 
     .. std_req:: support_8452
        :id: std_req__iso26262__support_8452
        :status: valid
        :version: 1
-       :tags: open
 
 
     .. std_req:: support_8453
        :id: std_req__iso26262__support_8453
        :status: valid
        :version: 1
-       :tags: open
 
 
     .. std_req:: support_9411
        :id: std_req__iso26262__support_9411
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: support_9412
        :id: std_req__iso26262__support_9412
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: support_9421
@@ -1495,21 +1491,21 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_9422
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_9423
        :id: std_req__iso26262__support_9423
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: support_9424
        :id: std_req__iso26262__support_9424
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_9431
@@ -1523,14 +1519,14 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_9432
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_9433
        :id: std_req__iso26262__support_9433
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_9434
@@ -1586,21 +1582,21 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_1141
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: support_1142
        :id: std_req__iso26262__support_1142
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_1143
        :id: std_req__iso26262__support_1143
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_11441
@@ -1614,49 +1610,49 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_11442
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_11451
        :id: std_req__iso26262__support_11451
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_11452
        :id: std_req__iso26262__support_11452
        :status: valid
        :version: 1
-       :tags: open
+       :tags: recommendation
 
 
     .. std_req:: support_11453
        :id: std_req__iso26262__support_11453
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_11454
        :id: std_req__iso26262__support_11454
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_11461
        :id: std_req__iso26262__support_11461
        :status: valid
        :version: 1
-       :tags: open
+       :tags: ok
 
 
     .. std_req:: support_11462
        :id: std_req__iso26262__support_11462
        :status: valid
        :version: 1
-       :tags: open
+       :tags: recommendation
 
 
     .. std_req:: support_11471
@@ -1691,21 +1687,21 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_11481
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: support_11482
        :id: std_req__iso26262__support_11482
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: support_11483
        :id: std_req__iso26262__support_11483
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: support_11491
@@ -1726,42 +1722,42 @@ Part 8: Supporting processes
        :id: std_req__iso26262__support_12421
        :status: valid
        :version: 1
-       :tags: action
+       :tags: ok
 
 
     .. std_req:: support_12422
        :id: std_req__iso26262__support_12422
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_12423
        :id: std_req__iso26262__support_12423
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
     .. std_req:: support_12424
        :id: std_req__iso26262__support_12424
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_12425
        :id: std_req__iso26262__support_12425
        :status: valid
        :version: 1
-       :tags: open
+       :tags: action
 
 
     .. std_req:: support_1243
        :id: std_req__iso26262__support_1243
        :status: valid
        :version: 1
-       :tags: open
+       :tags: n/a
 
 
 * Workproducts
