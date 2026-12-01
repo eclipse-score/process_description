@@ -284,7 +284,7 @@ Checks for Architectural Design
    :id: gd_req__arch_linkage_safety
    :status: valid
    :version: 1
-   :tags: prio_1_automation, attribute, check
+   :tags: done_automation, attribute, check
    :satisfies: wf__cr_mt_featarch[version==1], wf__cr_mt_comparch[version==1]
    :complies: std_req__aspice_40__SWE-2-BP4[version==1]
 
@@ -294,7 +294,7 @@ Checks for Architectural Design
    :id: gd_req__arch_linkage_safety_trace
    :status: valid
    :version: 1
-   :tags: prio_1_automation, attribute, check
+   :tags: done_automation, attribute, check
    :satisfies: wf__cr_mt_featarch[version==1], wf__cr_mt_comparch[version==1]
    :complies: std_req__iso26262__software_746[version==1], std_req__iso26262__software_748[version==1]
 
@@ -362,7 +362,7 @@ Checks for Architectural Design
    :id: gd_req__arch_consistency_interf
    :status: valid
    :version: 2
-   :tags: prio_2_automation, model, check
+   :tags: done_automation, model, check
    :satisfies: wf__cr_mt_featarch[version==1], wf__cr_mt_comparch[version==1]
 
    It shall be checked if any interface linked to the features (link from Logical Arc. Interface to Feature via the "included_by" link must be defined and exists) is matched by an "implements" link in the Module (from component to Logical Arc. Interface). Additionally it shall be checked if the feature architecture are linked against at least one logical architectural interface.
