@@ -54,8 +54,8 @@ Roles
    * Supports reporting of security related project status
    * Reports security weaknesses, vulnerabilities
    * Coaches the project team w.r.t all questions related to security
-   * Plans and approves the security audit (to be discussed, currently not in scope)
-   * Plans and approves the formal security reviews
+   * Plans and approves the security audit (currently tailored out)
+   * Plans and approves the formal security reviews (currently tailored out)
    * Approval of security analyses
    * Checks that every person in his team has sufficient security skills for their role
 
@@ -84,6 +84,8 @@ Roles
    Authority
 
    * Decision on the passing or failing of an audit
+
+   The security audit and the formal security reviews are currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. needextend:: "c.this_doc()"
    :+tags: security_management

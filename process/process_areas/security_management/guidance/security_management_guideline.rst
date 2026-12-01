@@ -134,15 +134,14 @@ Security Management Guideline
    Any unspecified functions, such as code for debugging or instrumentation, must either be deactivated
    or removed prior to release, unless their presence does not affect security compliance.
 
-   **Scheduling of Reviews and Audit:**
+   **Formal Security Reviews and Security Audit:**
 
-   Scheduling is done in the same way as for all work products definition by issues.
-   The respective work products are :need:`wp__fdr_reports_security`,  and  :need:`wp__audit_report_security`
+   No formal security reviews (:need:`wp__fdr_reports_security`) and no security audit
+   (:need:`wp__audit_report_security`) are planned, see :need:`gd_guidl__security_tailored`.
 
    **Cybersecurity Assessment:**
 
    No cybersecurity assessment is planned, see :need:`gd_guidl__security_tailored`.
-   The formal document reviews, the security audit and the security analyses are not a cybersecurity assessment.
 
 
    **Planning of Security Analyses:**
@@ -224,7 +223,9 @@ Security Management Guideline
 
    The reasoning is:
 
-   - for "prj_management" standard requirements 648*: No cybersecurity assessment planned, as also no finalized cybersecurity case is planned
+   - for "prj_management" standard requirements 6481 to 6489 (ISO/SAE 21434 clause 6.4.8, cybersecurity assessment): No cybersecurity assessment planned, as also no finalized cybersecurity case is planned
+   - for the formal security reviews (:need:`wf__p_formal_security_rv`, :need:`wp__fdr_reports_security`): No formal security reviews planned. ISO/SAE 21434 does not require them; the security work products are approved as defined in their workflows
+   - for the security audit (:need:`wf__p_fs_audit_security`, :need:`wp__audit_report_security`): No security audit planned
 
 .. needextend:: "c.this_doc()"
    :+tags: security_management
