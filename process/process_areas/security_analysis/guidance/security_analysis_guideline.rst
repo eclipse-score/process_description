@@ -171,8 +171,9 @@ is based on the out-of-context assumptions documented in the :need:`wp__platform
 
 The following activities are performed and recorded for each threat scenario:
 
-* Asset identification: the assets with their cybersecurity properties (confidentiality, integrity, availability)
-  are identified.
+* Asset identification: the assets with their cybersecurity properties are identified. The properties named by
+  ISO/SAE 21434 are confidentiality, integrity and availability; authenticity, authorization and non-repudiation
+  shall be considered as well.
 * Threat scenario identification: the threat scenarios that compromise the cybersecurity properties of the assets are
   identified. STRIDE (:need:`gd_guidl__threat_models_stride`) can be used to elicit threat scenarios; it does not
   replace the attack path analysis or the attack feasibility rating.
@@ -198,7 +199,9 @@ outputs of the analysis. They are not risk treatment decisions.
 
    The reasoning is:
 
-   - for "assessment" standard requirements 158* and 159*: No risk values and no risk treatment decisions, as there is no item and therefore no damage scenarios and impact ratings; these are determined by the system integrator
+   - for "assessment" standard requirements 15821 and 15822 (ISO/SAE 21434 clause 15.8, risk value determination)
+     and 15921 (clause 15.9, risk treatment decision): No risk values and no risk treatment decisions, as there is
+     no item and therefore no damage scenarios and impact ratings; these are determined by the system integrator
 
 .. needextend:: "c.this_doc()"
    :+tags: security_analysis
