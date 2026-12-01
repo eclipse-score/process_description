@@ -73,7 +73,7 @@ For a detailed explanation of workflows and their role within the process model,
    | The Security Manager and the process community shall support the external auditor during this.
    | The Project Manager and and the Security Manager shall approve the audit report.
    |
-   | This is currently tailored out (needs discussion).
+   | This is currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workflow:: Perform Formal Security Reviews
    :id: wf__p_formal_security_rv
@@ -95,7 +95,7 @@ For a detailed explanation of workflows and their role within the process model,
    | The Project Lead and and the Security Manager shall approve the formal reviews.
    | Therefore a checklists exist to guide the creator of the relevant security documents.
    |
-   | This is currently tailored out (needs discussion).
+   | This is currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workflow:: Create/Maintain Security Manual
    :id: wf__cr_mt_security_manual
@@ -159,8 +159,6 @@ For a detailed explanation of workflows and their role within the process model,
            wp__platform_security_plan[version==1],
            wp__module_security_package[version==1],
            wp__platform_security_package[version==1],
-           wp__audit_report_security[version==1],
-           wp__fdr_reports_security[version==1],
            wp__sw_platform_sbom[version==1],
            wp__sw_module_sbom[version==1]
    :output: wp__issue_track_system[version==1], wp__module_sw_release_note[version==1], wp__platform_sw_release_note[version==1]

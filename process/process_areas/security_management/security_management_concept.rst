@@ -93,7 +93,7 @@ Security Management Work Products
 Apart from the security plans the main work products of security management are (see also the link to workflows below):
 
 * :need:`Security Manual <wp__platform_security_manual>` - the Security Manual defines the requirements for safe and secure usage or integration of the SW platform (or its individual modules)
-* :need:`Reviews <wp__fdr_reports_security>` - on Security Plan, Security Package and Security Analyses, according to ISO SAE 21434 requirements
+* :need:`Reviews <wp__fdr_reports_security>` - on Security Plan, Security Package and Security Analyses (currently tailored out)
 * :need:`Security Package <wp__platform_security_package>` - the Security Package does not contain the security argumentation. By this the development project ensures it does not take over liability for the SW platform (or its individual modules). But it enables the distributors to integrate the SW platform (or its individual modules) in their Security Package.
 
 Security Management Tooling
