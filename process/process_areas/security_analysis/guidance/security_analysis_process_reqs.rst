@@ -91,8 +91,10 @@ Process Security Analysis Attributes
               std_req__isosae21434__assessment_15724[version==1],
               std_req__isosae21434__assessment_15725[version==1]
 
-   Each threat shall have an associated treatment (accept, avoid, reduce, share) or AoU.
-   If mitigation has not yet been implemented, do not use this option.
+   Each threat scenario shall be linked to the security requirements or security controls that address it, or to an AoU.
+   The security analysis does not decide on the risk treatment, this is done by the system integrator
+   (see :need:`gd_guidl__security_analysis_tailored`).
+   If the security requirement or security control has not yet been implemented, do not use this option.
    If status == valid then mitigated_by is mandatory.
 
 .. gd_req:: Security Analysis attribute: mitigation issue
