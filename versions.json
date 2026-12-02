@@ -16,6 +16,10 @@
     "url": "https://eclipse-score.github.io/process_description/pr-901/"
   },
   {
+    "version": "pr-904",
+    "url": "https://eclipse-score.github.io/process_description/pr-904/"
+  },
+  {
     "version": "v2.0.1",
     "url": "https://eclipse-score.github.io/process_description/v2.0.1/"
   },
@@ -54,17 +58,5 @@
   {
     "version": "v2.2.5",
     "url": "https://eclipse-score.github.io/process_description/v2.2.5/"
-  },
-  {
-    "version": "pr-904",
-    "url": "https://eclipse-score.github.io/process_description/pr-904/"
-  },
-  {
-    "version": "pr-905",
-    "url": "https://eclipse-score.github.io/process_description/pr-905/"
-  },
-  {
-    "version": "pr-906",
-    "url": "https://eclipse-score.github.io/process_description/pr-906/"
   }
 ]
