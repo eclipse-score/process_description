@@ -87,6 +87,7 @@ The process model contains
 Improvements
 ------------
 
+- fix: forwards-compatible filter- #907⁠ by @a-zw in https://github.com/eclipse-score/process_description/pull/907
 - Update audit 8 status by @aschemmel-tech in https://github.com/eclipse-score/process_description/pull/906
 - Mark architecture checks as automated- #905⁠ by @RolandJentschETAS in https://github.com/eclipse-score/process_description/pull/905
 - Update dependency score_docs_as_code to v9.2.0 by @eclipse-score-bot in https://github.com/eclipse-score/process_description/pull/903
