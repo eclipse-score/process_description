@@ -58,43 +58,28 @@ For a detailed explanation of workflows and their role within the process model,
    :id: wf__p_fs_audit_security
    :status: valid
    :version: 1
-   :responsible: rl__security_external_auditor[version==1]
+   :responsible: rl__security_manager[version==1]
    :approved_by: rl__project_lead[version==1]
-   :supported_by: rl__security_manager[version==1], rl__security_engineer[version==1]
    :input: wp__module_security_plan[version==1],
-           wp__platform_security_plan[version==1],
-           wp__module_security_package[version==1],
-           wp__platform_security_package[version==1]
+           wp__platform_security_plan[version==1]
    :output: wp__audit_report_security[version==1]
    :contains: gd_guidl__security_plan_definitions[version==1]
    :has: doc_concept__security_management_process[version==1], doc_getstrt__security_management_process[version==1]
 
-   | The external auditor is responsible to perform a security audit.
-   | The Security Manager and the process community shall support the external auditor during this.
-   | The Project Manager and and the Security Manager shall approve the audit report.
-   |
    | This is currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workflow:: Perform Formal Security Reviews
    :id: wf__p_formal_security_rv
    :status: valid
    :version: 1
-   :responsible: rl__security_external_auditor[version==1]
+   :responsible: rl__security_manager[version==1]
    :approved_by: rl__project_lead[version==1]
-   :supported_by: rl__security_manager[version==1], rl__security_engineer[version==1]
    :input: wp__module_security_plan[version==1],
-           wp__platform_security_plan[version==1],
-           wp__module_security_package[version==1],
-           wp__platform_security_package[version==1]
+           wp__platform_security_plan[version==1]
    :output: wp__fdr_reports_security[version==1]
-   :contains: gd_guidl__security_plan_definitions[version==1], gd_chklst__security_plan[version==1], gd_chklst__security_package[version==1]
+   :contains: gd_guidl__security_plan_definitions[version==1]
    :has: doc_concept__security_management_process[version==1], doc_getstrt__security_management_process[version==1]
 
-   | The external auditor is responsible to perform the formal reviews on Security plan and Security Analysis.
-   | The Security Manager shall support the external auditor during the reviews.
-   | The Project Lead and and the Security Manager shall approve the formal reviews.
-   | Therefore a checklists exist to guide the creator of the relevant security documents.
-   |
    | This is currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workflow:: Create/Maintain Security Manual
