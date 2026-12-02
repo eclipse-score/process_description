@@ -60,7 +60,7 @@ The attributes of the template are described in :ref:`process_requirements_secur
 #. Replace the placeholders in the "id" attribute with the name of the feature or component and a short description of the element so that it can be easily identified.
 #. Document the threat ID from the threat model :need:`gd_guidl__threat_models_stride` that applies to the element in the "threat_id" attribute.
 #. Describe the threat effect of the threat model on the element in the "threat_effect" attribute. Use the threat description and enlarge it if it's applicable to the considered element.
-#. Document the mitigation. This can be (accept, avoid, reduce, share) of the threat.
+#. Link the security requirements that address the threat, or an AoU, in the "mitigated_by" attribute. The risk treatment decision is taken by the system integrator (see :ref:`security_analysis_scope`).
 #. If there is no mitigation or existing mitigation is not sufficient, a mitigation issue has to be created in the Issue Tracking system and linked in the "mitigation_issue" attribute.
 #. The analysis is finished if for each identified threat a sufficient mitigation exists.
 #. Unless the attribute sufficient is yes, mitigation and argument attributes can be still empty.

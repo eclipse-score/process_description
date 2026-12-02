@@ -56,7 +56,7 @@ Roles
    Authority
 
    * Escalation of security topics to the Security Manager
-   * Creation of Issues in the Issue Tracking System for needed mitigations (accept, avoid, reduce, share)
+   * Creation of Issues in the Issue Tracking System for needed mitigations
 
 Contributing Roles:
 
