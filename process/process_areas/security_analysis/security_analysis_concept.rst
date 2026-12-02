@@ -45,7 +45,7 @@ The objective of the **Security Analysis** is to show that the architecture crea
 fulfill the requirements does not introduce possible vulnerabilities which would
 break the security requirements.
 Alternatively, it ensures that the possibility of these vulnerabilities is reduced to an acceptable
-level. This can be achieved by mitigation actions (accept, avoid, reduce, share). The Security
+level. This can be achieved by security requirements, security controls or AoUs. The Security
 Analysis is used to find possible threats and their effects. The possible threats are
 systematically identified by applying threat models :need:`gd_guidl__threat_models_stride`.
 
@@ -137,9 +137,7 @@ How to mitigate?
 ================
 Security requirements resulting from the Platform analysis become :need:`wp__requirements_stkh` for the features. Identified risks without a mitigation remain open and are tracked in the issue tracking
 system :need:`wp__issue_track_system` until they are resolved.
-Resolution may include accepting or avoiding the risk.
-Further a new security control may be required to reduce the risk.
-Finally, the risk may be shared if applicable.
+Resolution may require a new security requirement or security control.
 Security assumptions resulting from the analysis are documented properly as :need:`wp__requirements_sw_platform_aou`.
 
 What analysis shall be done in which level?

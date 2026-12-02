@@ -91,10 +91,11 @@ Process Security Analysis Attributes
               std_req__isosae21434__assessment_15724[version==1],
               std_req__isosae21434__assessment_15725[version==1]
 
-   Each threat scenario shall be linked to the security requirements or security controls that address it, or to an AoU.
+   Each threat scenario shall be linked to the security requirements that address it, or to an AoU.
+   A security control is linked through the security requirement it implements.
    The security analysis does not decide on the risk treatment, this is done by the system integrator
    (see :need:`gd_guidl__security_analysis_tailored`).
-   If the security requirement or security control has not yet been implemented, do not use this option.
+   If the security requirement has not yet been implemented, do not use this option.
    If status == valid then mitigated_by is mandatory.
 
 .. gd_req:: Security Analysis attribute: mitigation issue
@@ -108,7 +109,7 @@ Process Security Analysis Attributes
               std_req__isosae21434__continual_8621[version==1],
               std_req__isosae21434__continual_8622[version==1]
 
-   If a new security mitigation (avoid, reduce, or share) is needed, link to the issue and keep status invalid until the mitigation is sufficient.
+   If a new security mitigation is needed, link to the issue and keep status invalid until the mitigation is sufficient.
 
 .. gd_req:: Security Analysis attribute: sufficient
    :id: gd_req__sec_attr_sufficient
