@@ -225,7 +225,10 @@ Security Management Guideline
 
    - for "prj_management" standard requirements 6481 to 6489 (ISO/SAE 21434 clause 6.4.8, cybersecurity assessment): No cybersecurity assessment planned, as also no finalized cybersecurity case is planned
    - for the formal security reviews (:need:`wf__p_formal_security_rv`, :need:`wp__fdr_reports_security`): No formal security reviews planned. ISO/SAE 21434 does not require them; the security work products are approved as defined in their workflows
-   - for the security audit (:need:`wf__p_fs_audit_security`, :need:`wp__audit_report_security`): No security audit planned
+   - for the security audit (:need:`wf__p_fs_audit_security`, :need:`wp__audit_report_security`): No separate security audit planned. The ISO/SAE 21434 cybersecurity audit
+     is an organizational audit; its report (:need:`std_wp__isosae21434__org_management_555`) is provided by
+     :need:`wp__process_strategy` and :need:`wp__process_description`, with audits supported by
+     :need:`rl__security_external_auditor` (see :need:`doc_concept__process_management`)
 
 .. needextend:: "c.this_doc()"
    :+tags: security_management
