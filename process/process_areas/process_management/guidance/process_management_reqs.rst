@@ -68,7 +68,7 @@ Process Building Blocks Attributes
    :id: gd_req__process_management_build_blocks_attr
    :status: valid
    :version: 1
-   :tags: manual_prio_1, attribute, mandatory
+   :tags: done_automation, attribute, mandatory
    :satisfies: wf__cr_mt_process_mgt_strategy[version==1], wf__def_app_process_description[version==1], wf__mon_imp_process_description[version==1]
    :complies: std_req__iso26262__management_5421[version==1], std_req__iso26262__management_5422[version==1], std_req__aspice_40__gp-311[version==1]
 
@@ -91,7 +91,7 @@ Process Building Blocks Linkage
    :id: gd_req__process_management_build_blocks_link
    :status: valid
    :version: 1
-   :tags: manual_prio_1, attribute, mandatory
+   :tags: done_automation, attribute, mandatory
    :satisfies: wf__cr_mt_process_mgt_strategy[version==1], wf__def_app_process_description[version==1], wf__mon_imp_process_description[version==1]
    :complies: std_req__iso26262__management_5421[version==1], std_req__iso26262__management_5422[version==1], std_req__aspice_40__gp-311[version==1]
 
