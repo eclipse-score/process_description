@@ -37,10 +37,16 @@ Irrelevant clauses for the project process requirements and work products compli
 "Annex A-H:" - as it contains no requirements and work products
 
 
-Relevant clauses are:
+The tailoring is documented as follows:
 
-Tailoring documentation is planned in
-https://github.com/eclipse-score/score/issues/696
+- on clause level: in the list of irrelevant clauses above;
+- on requirement level: the tailored out requirements are linked with their rationale from the
+  "... Tailored" guidelines of the process areas (e.g. :need:`gd_guidl__security_analysis_tailored`);
+- on work product level: the tailored out work products are linked from :need:`wp__tailoring_work_products`.
+
+The tailoring is confirmed in the security plan of the project (documented in the PMP).
+
+Relevant clauses are:
 
 
 Clause 5: Organizational cybersecurity management

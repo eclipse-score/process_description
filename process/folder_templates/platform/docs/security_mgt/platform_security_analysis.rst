@@ -45,37 +45,52 @@ Platform Security Analysis
 --------------------------
 The following deliverables are the outcome of a security analysis on the platform.
 
-#. Identification of threats and mitigations
+#. Identification of threats and mitigations, with the assets, attack paths and attack feasibility of each threat scenario (see :need:`gd_guidl__security_analysis`)
 #. Stakeholder security requirements definition
 #. Security assumptions definition
 
-Threat and Risk Identification
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Threat Scenarios and Attack Feasibility
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Each attack path has its own row with its own attack feasibility rating and rationale. A threat scenario with
+several attack paths has several rows.
+
 .. ..  attention::
 ..     Add the actual threats and mitigations as examples from the platform security analysis of the middleware.
 
-.. list-table:: Threat and Risk Identification
+.. list-table:: Threat Scenarios and Attack Feasibility
         :header-rows: 1
 
         * - Id
-          - Identified Threat
-          - Corresponding mitigation
-          - Comment/Remark
+          - Threat scenario
+          - Asset and cybersecurity property
+          - Attack path
+          - Attack feasibility rating
+          - Rationale for the attack feasibility rating
+          - Mitigation (security requirement) or assumption of use
 
         * - 1
           - Eg: A backend attacker performs MiTM between the OEM cloud and the platform component.
+          - <asset, confidentiality / integrity / availability>
+          - <attack path that realizes the threat scenario>
+          - <high / medium / low / very low>
+          - <Rationale for the attack feasibility rating>
           - Eg: End to end TLS between the platform component and the OEM cloud service mitigates the MiTM attacks.
-          - <Rationale for mitigation>
 
         * - 2
           - Eg: Unauthorized access to the onboard diagnostic stack from external interfaces.
+          - <asset, confidentiality / integrity / availability>
+          - <attack path that realizes the threat scenario>
+          - <high / medium / low / very low>
+          - <Rationale for the attack feasibility rating>
           - Eg: Authentication and authorization mechanisms such as usage of tokens prevents such unauthorized access.
-          - <Rationale for result>
 
         * - 3
           - Eg: Static configuration files are manipulated by an inside attacker.
+          - <asset, confidentiality / integrity / availability>
+          - <attack path that realizes the threat scenario>
+          - <high / medium / low / very low>
+          - <Rationale for the attack feasibility rating>
           - Eg: OS specific access control mechanisms and least privilege principle prevents such unauthorized manipulation.
-          - <Rationale for result>
 
 
 
