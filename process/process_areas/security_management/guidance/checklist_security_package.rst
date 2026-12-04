@@ -23,5 +23,7 @@ Security Package Formal Review Checklist
 
    For the content see here: `Security Package Formal Review Checklist <https://eclipse-score.github.io/module_template/main/module/security_mgt/module_security_package_fdr.html>`__
 
+   Formal security reviews are currently tailored out, see :need:`gd_guidl__security_tailored`.
+
 .. needextend:: "c.this_doc()"
    :+tags: security_management

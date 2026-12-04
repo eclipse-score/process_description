@@ -50,12 +50,12 @@ Roles
 
    * Creates and maintains following security artifacts at platform level: Platform Security Plan, Platform Security Package, Platform Security Manual, Platform SBOM
    * Approves following security artifacts at module: Module Security Plan, Module Security Package, Module Security Manual, Module SBOM
-   * Verifies, that the preconditions for the "release for production", which are  part of the release notes, are fulfilled, and the correctness, completeness and consistency of the release notes
+   * Verifies, that the preconditions for the "release for post-development", which are  part of the release notes, are fulfilled, and the correctness, completeness and consistency of the release notes
    * Supports reporting of security related project status
    * Reports security weaknesses, vulnerabilities
    * Coaches the project team w.r.t all questions related to security
-   * Plans and approves the security audit (to be discussed, currently not in scope)
-   * Plans and approves the formal security reviews
+   * Plans and approves the security audit (currently tailored out)
+   * Plans and approves the formal security reviews (currently tailored out)
    * Approval of security analyses
    * Checks that every person in his team has sufficient security skills for their role
 
@@ -84,6 +84,8 @@ Roles
    Authority
 
    * Decision on the passing or failing of an audit
+
+   The security audit and the formal security reviews are currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. needextend:: "c.this_doc()"
    :+tags: security_management
