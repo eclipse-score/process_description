@@ -23,10 +23,78 @@ Security Analysis Checklist
    :version: 1
    :tags: security_analysis
 
-   For the content see here:
+   | **1. Purpose**
+   | The purpose of this checklist is to collect the topics to be checked during the verification of a security
+     analysis on platform, feature and component level (:need:`wf__vy_sec_analyses`).
+   | It will not be filled out, but considered during the verification. The result is recorded in the verification
+     report of the platform or of the module.
+   |
+   | **2. Checklist**
 
-   - :need:`doc__platform_name_security_analysis_fdr` (platform)
-   - (tbd) `Security Analysis Checklist <https://eclipse-score.github.io/module_template/main/module/security_mgt/index.html>`__ (module)
+   See also :ref:`review_concept` for further information about reviews in general and inspection in particular.
+   The scope of the analysis is defined in :ref:`security_analysis_scope`.
+
+   .. list-table:: Security Analysis Checklist
+      :header-rows: 1
+      :widths: 6,40,10,24
+
+      * - Id
+        - Topic
+        - Level
+        - Reference
+      * - 1
+        - Is the analysis performed with the template of its level, and are the mandatory attributes provided?
+        - all
+        - :need:`gd_req__sec_structure`, :need:`gd_req__sec_attr_mandatory`
+      * - 2
+        - Is the trust boundary model defined, and are the attack surfaces of each asset identified?
+        - platform
+        - :need:`gd_guidl__security_analysis`
+      * - 3
+        - Are the assets identified with their cybersecurity properties (confidentiality, integrity, availability;
+          authenticity, authorization and non-repudiation considered)?
+        - all
+        - :ref:`security_analysis_scope`
+      * - 4
+        - Are all applicable threat models (feature, component) or threat scenarios (platform) applied, and is the
+          reason documented where one is not applicable?
+        - all
+        - :need:`gd_req__sec_attr_stride_threat_id`, :need:`gd_req__sec_attr_threat_scenario_id`,
+          :need:`gd_req__sec_attr_teffect`
+      * - 5
+        - Are the attack paths of each threat scenario identified?
+        - all
+        - :ref:`security_analysis_scope`
+      * - 6
+        - Is the attack feasibility of each attack path rated (high, medium, low, very low) with the attack
+          potential-based approach, and is the rationale of the rating recorded?
+        - all
+        - :ref:`security_analysis_scope`
+      * - 7
+        - Is the analysis free of damage scenarios, impact ratings, risk values and risk treatment decisions?
+        - all
+        - :need:`gd_guidl__security_analysis_tailored`
+      * - 8
+        - Is each threat scenario linked to the security requirements that address it, or to an AoU, and do the
+          linkage checks pass?
+        - all
+        - :need:`gd_req__sec_attr_mitigated_by`, :need:`gd_req__sec_linkage_security`,
+          :need:`gd_req__sec_linkage_check`
+      * - 9
+        - Where the mitigation is not sufficient, is a mitigation issue linked, and are "sufficient" and the argument
+          set?
+        - all
+        - :need:`gd_req__sec_attr_mitigation_issue`, :need:`gd_req__sec_attr_sufficient`,
+          :need:`gd_req__sec_argument`
+      * - 10
+        - Are the AoUs used as mitigation, and the security assumptions of the analysis, documented in the security
+          manual?
+        - all
+        - :need:`gd_req__sec_attr_aou`, :need:`wp__platform_security_manual`
+      * - 11
+        - Are the linked security elements valid, and are all artifacts of the analysis "valid" and "sufficient"?
+        - all
+        - :need:`gd_req__sec_linkage_status_check`, :need:`gd_req__sec_finalization_check`
 
 .. needextend:: "c.this_doc()"
    :+tags: security_analysis
