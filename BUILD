@@ -27,6 +27,12 @@ docs_bundle(
 
 docs(
     source_dir = "process",
+    # docs() globs only text and image sources; files referenced via
+    # :download: (e.g. PDFs) must be declared, or Sphinx cannot read them
+    # inside the Bazel sandbox.
+    data = [
+        "process/release_notes/_assets/ECLIPSE-1902-152_2025-R087-Safety-Audit-Summary-SCORE-V4R0.pdf",
+    ],
     bundles = [{
         "bundle": ":ai_process_extension",
         "mount_at": "process_extensions",
