@@ -48,5 +48,8 @@ The following workflows are executed:
 
 In addition create a release management plan as part of the platform management plan according to :need:`wf__platform_cr_mt_platform_mgmt_plan`.
 
+For a module version that may need to be yanked from the project's module registry, follow
+:need:`wf__rel_yank_module_version` and :ref:`yanking_module_versions`.
+
 .. needextend:: "c.this_doc()"
    :+tags: release_management

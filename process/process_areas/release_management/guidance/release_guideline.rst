@@ -106,6 +106,49 @@ Platform Release
    * Publish within Eclipse SDV.
 
 
+.. _yanking_module_versions:
+
+Yanking Module Versions
+-----------------------
+
+Yanking a module version in the project's module registry can break builds that depend on it.
+This procedure applies to all module versions, including internal and released versions.
+
+1. **Assess and propose**:
+
+   * Identify the affected module and versions, the serious bug or security vulnerability,
+     the expected impact on dependent builds, and any available workaround or replacement.
+   * Track the problem and proposed yank in the issue tracking system, subject to the
+     confidentiality requirements for security vulnerabilities.
+
+2. **Agree in the TLC**:
+
+   * Present the proposed yank, its reason and expected impact to the
+     :need:`Technical Lead Circle (TLC) <rl__technical_lead_circle>`. Obtain agreement in a
+     TLC meeting before yanking the version.
+   * Record the decision and a reference to the meeting minutes as
+     :need:`Communication Evidence <wp__communication_evidence>`, respecting any security
+     confidentiality requirements.
+
+3. **Inform all parties**:
+
+   * Identify the parties to inform, including affected users, integrators and maintainers.
+     Communicate the decision, affected module and versions, expected build impact and any
+     available workaround or replacement.
+   * Follow :ref:`prm_notifications` to notify affected parties and record the notifications
+     as :need:`Communication Evidence <wp__communication_evidence>`. Notify before the yank
+     where possible, or as soon as possible afterwards.
+   * For vulnerabilities, coordinate communication with the Security Team and follow the
+     confidential reporting and disclosure requirements in :ref:`guideline_security_management`.
+
+4. **Execute and follow up**:
+
+   * After TLC alignment, update the project's module registry to yank the agreed module versions.
+     Record the change in the tracking record and verify that it reflects the decision.
+   * Track the resolution and communicate relevant updates, such as a replacement version or
+     workaround, to affected parties.
+
+
 Tracking and Communication
 ---------------------------
 

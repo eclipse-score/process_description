@@ -112,6 +112,17 @@ Only released software modules can be included into a platform release.
    * Adds and removes delivery containers to the Platform
    * Releases the module
 
+Yanking Module Versions
+=======================
+
+A module version in the project's module registry may be yanked in response to a serious bug or
+security vulnerability. Yanking can break downstream builds, so the decision requires prior
+agreement in the :need:`Technical Lead Circle (TLC) <rl__technical_lead_circle>`, and all
+parties must be informed.
+This applies to all module versions, without distinguishing internal and released versions.
+
+The procedure is described in :ref:`yanking_module_versions`.
+
 Branching Strategy
 ==================
 

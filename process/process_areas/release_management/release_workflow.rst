@@ -147,6 +147,22 @@ For a detailed explanation of workflows and their role within the process model,
      :need:`wp__verification_platform_ver_report`.
 
 
+.. workflow:: Agree and Communicate Module Version Yank
+   :id: wf__rel_yank_module_version
+   :status: valid
+   :version: 1
+   :responsible: rl__technical_lead_circle[version==1]
+   :approved_by: rl__technical_lead_circle[version==1]
+   :supported_by: rl__security_team[version==1]
+   :input: wp__issue_track_system[version==1]
+   :output: wp__communication_evidence[version==1], wp__issue_track_system[version==1]
+   :contains: gd_guidl__rel_management[version==2]
+   :has: doc_concept__rel_process[version==1], doc_getstrt__release_process[version==1]
+
+   The Technical Lead Circle agrees on a proposed yank before the project's module registry is changed.
+   The decision and communication to the parties are recorded as communication evidence.
+
+
 RAS(IC) for Release Management:
 *******************************
 

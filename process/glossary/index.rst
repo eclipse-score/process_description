@@ -197,6 +197,10 @@ Terms
      - Constraints and conditions defined at the platform level that must be considered by users integrating the platform into their applications.
      - :ref:`Building blocks concept<general_concepts_building_blocks>`
 
+   * - **Technical Lead Circle (TLC)**
+     - The circle of Project Leads, Community Leads and Module Leads that aligns on project-wide technical topics.
+     - :need:`Technical Lead Circle <rl__technical_lead_circle>`
+
    * - **Traceability**
      - The documented relationship between work products at different levels (requirements, architecture, design, code, tests) enabling impact analysis and coverage determination.
      - :ref:`Traceability concept<general_concepts_traceability>`
