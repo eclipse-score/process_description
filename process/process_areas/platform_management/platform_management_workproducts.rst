@@ -61,5 +61,20 @@ Platform Management Work Products
 
    Defines escalation path.
 
+.. workproduct:: Communication Evidence
+   :id: wp__communication_evidence
+   :status: valid
+   :version: 1
+   :tags: doc_lifecycle_model_2
+   :complies: std_req__aspice_40__iic-13-09[version==1],
+              std_req__aspice_40__iic-13-52[version==1]
+
+   Communication evidence records or references relevant project communication, such as meeting
+   minutes, issue comments or other correspondence. It identifies the topic, date, participants
+   or recipients, and outcome. Meeting evidence records the decision and any open actions.
+
+   Evidence may be maintained in the relevant issue or in linked records. Access and content
+   must follow the confidentiality requirements applicable to the communication.
+
 .. needextend:: "c.this_doc()"
    :+tags: platform_management
