@@ -58,5 +58,9 @@
   {
     "version": "v2.3.0",
     "url": "https://eclipse-score.github.io/process_description/v2.3.0/"
+  },
+  {
+    "version": "pr-915",
+    "url": "https://eclipse-score.github.io/process_description/pr-915/"
   }
 ]
