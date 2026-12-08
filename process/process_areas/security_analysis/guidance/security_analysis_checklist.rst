@@ -47,9 +47,11 @@ Security Analysis Checklist
         - all
         - :need:`gd_req__sec_structure`, :need:`gd_req__sec_attr_mandatory`
       * - 2
-        - Is the trust boundary model defined, and are the attack surfaces of each asset identified?
-        - platform
-        - :need:`gd_guidl__security_analysis`
+        - Are the attack surfaces identified (platform: of each asset, with the trust boundary model; feature: between
+          the modules/components; component: between the sub-components and units)?
+        - all
+        - :need:`gd_guidl__security_analysis`, :need:`wp__feature_security_analysis`,
+          :need:`wp__sw_component_security_analysis`
       * - 3
         - Are the assets identified with their cybersecurity properties (confidentiality, integrity, availability;
           authenticity, authorization and non-repudiation considered)?

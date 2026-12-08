@@ -67,6 +67,7 @@ several attack paths has several rows.
           - Attack feasibility rating
           - Rationale for the attack feasibility rating
           - Mitigation (security requirement) or assumption of use
+          - Argument: why the mitigation is sufficient, or how it is improved
 
         * - 1
           - Eg: A backend attacker performs MiTM between the OEM cloud and the platform component.
@@ -75,6 +76,7 @@ several attack paths has several rows.
           - <high / medium / low / very low>
           - <Rationale for the attack feasibility rating>
           - Eg: End to end TLS between the platform component and the OEM cloud service mitigates the MiTM attacks.
+          - <Argument why the mitigation is sufficient, or how it is improved>
 
         * - 2
           - Eg: Unauthorized access to the onboard diagnostic stack from external interfaces.
@@ -83,6 +85,7 @@ several attack paths has several rows.
           - <high / medium / low / very low>
           - <Rationale for the attack feasibility rating>
           - Eg: Authentication and authorization mechanisms such as usage of tokens prevents such unauthorized access.
+          - <Argument why the mitigation is sufficient, or how it is improved>
 
         * - 3
           - Eg: Static configuration files are manipulated by an inside attacker.
@@ -91,6 +94,7 @@ several attack paths has several rows.
           - <high / medium / low / very low>
           - <Rationale for the attack feasibility rating>
           - Eg: OS specific access control mechanisms and least privilege principle prevents such unauthorized manipulation.
+          - <Argument why the mitigation is sufficient, or how it is improved>
 
 
 
