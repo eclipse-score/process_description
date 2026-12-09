@@ -49,6 +49,7 @@ Project Management Roles
    * High-level project control and coordination between multiple software modules
    * Escalation instance
    * Planning and Approval the releases of the <Project>
+   * Decisions about yanking module versions
    * Approves security related artifacts likes security plan, security audit, security reviews, SBOM, security monitoring/verification, security trainings and including status reporting of security activities
 
    Authority
@@ -153,19 +154,6 @@ Project Development Roles
 
 Project Teams
 -------------
-
-.. role:: Technical Lead Circle
-   :id: rl__technical_lead_circle
-   :status: valid
-   :version: 1
-   :tags: cross_functional
-   :contains: rl__project_lead[version==1]
-
-   The Technical Lead Circle (TLC) consists of all Project Leads, Community Leads
-   and Module Leads.
-   A :need:`Committer <rl__committer>` may act as a Module Lead.
-   The TLC aligns on technical topics that affect the project, including decisions to yank
-   module versions from the project's module registry.
 
 .. role:: Platform Team
    :id: rl__platform_team
