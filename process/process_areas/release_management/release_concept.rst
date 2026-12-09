@@ -18,7 +18,7 @@ Concept Description
 .. doc_concept:: Concept Description
    :id: doc_concept__rel_process
    :status: valid
-   :version: 1
+   :version: 2
 
 This section describes the general concept for the release management process.
 The release process can be separated into two parts. On the first level are the software module
@@ -117,9 +117,7 @@ Yanking Module Versions
 
 A module version in the project's module registry may be yanked in response to a serious bug or
 security vulnerability. Yanking can break downstream builds, so the decision requires prior
-agreement in the :need:`Technical Lead Circle (TLC) <rl__technical_lead_circle>`, and all
-parties must be informed.
-This applies to all module versions, without distinguishing internal and released versions.
+agreement by the :need:`Project Lead <rl__project_lead>`, and all parties must be informed.
 
 The procedure is described in :ref:`yanking_module_versions`.
 

@@ -18,7 +18,7 @@ Getting Started
 .. doc_getstrt:: Getting Started on Release Management
    :id: doc_getstrt__release_process
    :status: valid
-   :version: 1
+   :version: 2
    :tags: release_mgt
 
 This document describes the steps to create a release of the SW and collaterals (test, documentation).
@@ -45,11 +45,10 @@ The following workflows are executed:
 * According to the planning create release notes for modules :need:`wf__rel_mod_rel_note` and platform :need:`wf__rel_platform_rel_note`
 * According to the planning create the platform handbook :need:`wf__rel_platform_handbook`
 * According to the planning create the module user manual :need:`wf__rel_mod_user_manual`
+* For a module version that may need to be yanked from the project's module registry, follow
+  :need:`wf__rel_yank_module_version` and :ref:`yanking_module_versions`
 
 In addition create a release management plan as part of the platform management plan according to :need:`wf__platform_cr_mt_platform_mgmt_plan`.
-
-For a module version that may need to be yanked from the project's module registry, follow
-:need:`wf__rel_yank_module_version` and :ref:`yanking_module_versions`.
 
 .. needextend:: "c.this_doc()"
    :+tags: release_management

@@ -18,7 +18,7 @@ Guideline
 .. gd_guidl:: Release Management Guideline
    :id: gd_guidl__rel_management
    :status: valid
-   :version: 2
+   :version: 3
    :complies: std_req__iso26262__software_1041[version==1],
               std_req__iso26262__management_6424[version==1],
               std_req__iso26262__management_64131[version==1],
@@ -121,14 +121,16 @@ This procedure applies to all module versions, including internal and released v
    * Track the problem and proposed yank in the issue tracking system, subject to the
      confidentiality requirements for security vulnerabilities.
 
-2. **Agree in the TLC**:
+2. **Agree on the yank**:
 
    * Present the proposed yank, its reason and expected impact to the
-     :need:`Technical Lead Circle (TLC) <rl__technical_lead_circle>`. Obtain agreement in a
-     TLC meeting before yanking the version.
-   * Record the decision and a reference to the meeting minutes as
-     :need:`Communication Evidence <wp__communication_evidence>`, respecting any security
-     confidentiality requirements.
+     :need:`Project Lead <rl__project_lead>` and obtain approval before yanking the version.
+   * For urgent or confidential cases, approval may be obtained asynchronously through the
+     tracked issue or a private security advisory, with the Security Team involved.
+   * Record the approval and the communication context as
+     :need:`Communication Evidence <wp__communication_evidence>`, respecting security
+     confidentiality requirements. Include the decision in the next applicable project meeting
+     or status record where one exists.
 
 3. **Inform all parties**:
 
@@ -143,7 +145,8 @@ This procedure applies to all module versions, including internal and released v
 
 4. **Execute and follow up**:
 
-   * After TLC alignment, update the project's module registry to yank the agreed module versions.
+   * After approval, the module registry :need:`Committer <rl__committer>` or designated
+     codeowner updates the project's module registry to yank the agreed module versions.
      Record the change in the tracking record and verify that it reflects the decision.
    * Track the resolution and communicate relevant updates, such as a replacement version or
      workaround, to affected parties.
