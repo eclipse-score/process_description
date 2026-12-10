@@ -651,7 +651,7 @@
                   
   <section id="security-analysis-guidelines">
 <h1>Security Analysis Guidelines<a class="headerlink" href="#security-analysis-guidelines" title="Link to this heading">#</a></h1>
-<div class="need_container docutils container" id="SNCB-ca5579f7">
+<div class="need_container docutils container" id="SNCB-813bd34a">
 <div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_gd_guidl table" id="gd_guidl__security_analysis">
 <tbody>
 <tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
@@ -723,7 +723,7 @@ in the analysis, so it can be recognized.</p>
 <li><p>Replace the placeholders in the “id” attribute with the name of the feature or component and a short description of the element so that it can be easily identified.</p></li>
 <li><p>Document the threat ID from the threat model <a class="reference internal" href="security_analysis_threat_models_guideline.html#gd_guidl__threat_models_stride" title="gd_guidl__threat_models_stride"><em class="xref need">STRIDE Threat Model</em></a> that applies to the element in the “threat_id” attribute.</p></li>
 <li><p>Describe the threat effect of the threat model on the element in the “threat_effect” attribute. Use the threat description and enlarge it if it’s applicable to the considered element.</p></li>
-<li><p>Document the mitigation. This can be (accept, avoid, reduce, share) of the threat.</p></li>
+<li><p>Link the security requirements that address the threat, or an AoU, in the “mitigated_by” attribute. The risk treatment decision is taken by the system integrator (see <a class="reference internal" href="#security-analysis-scope"><span class="std std-ref">Scope of the threat analysis</span></a>).</p></li>
 <li><p>If there is no mitigation or existing mitigation is not sufficient, a mitigation issue has to be created in the Issue Tracking system and linked in the “mitigation_issue” attribute.</p></li>
 <li><p>The analysis is finished if for each identified threat a sufficient mitigation exists.</p></li>
 <li><p>Unless the attribute sufficient is yes, mitigation and argument attributes can be still empty.</p></li>
@@ -808,7 +808,7 @@ can be recognized.</p>
 <li><p>If a threat scenario applies, use the template <a class="reference internal" href="security_analysis_threat_scenario_templates.html#gd_temp__plat_threat_scenario" title="gd_temp__plat_threat_scenario"><em class="xref need">Platform Security Analysis ...</em></a> to perform the analysis.</p></li>
 <li><p>For each identified potential threat, identify and document the potential mitigations. The potential mitigations are security requirements, which then serve as the stakeholder requirements for features.</p></li>
 <li><p>Document the Security assumptions derived from this process.</p></li>
-<li><p>Risk treatment can be done by using the following options: accept, avoid, reduce, share. The chosen risk treatment shall be documented.</p></li>
+<li><p>For each threat scenario, identify the attack paths and rate the attack feasibility of each attack path, see <a class="reference internal" href="#security-analysis-scope"><span class="std std-ref">Scope of the threat analysis</span></a>.</p></li>
 <li><p>If there is no mitigation or the mitigation is not sufficient, a mitigation issue has to be created in the Issue Tracking system and linked in the “mitigation_issue” attribute.</p></li>
 <li><p>The analysis shall continue until all applicable threat scenarios for each attack surface of each asset has been evaluated.</p></li>
 <li><p>The verification is done by applying the checklist <a class="reference internal" href="security_analysis_checklist.html#gd_chklst__security_analysis" title="gd_chklst__security_analysis"><em class="xref need">Security Analysis Checklist...</em></a>.</p></li>
@@ -823,11 +823,87 @@ updated accordingly. Therefore all necessary steps have to be repeated.</p>
 </section>
 <section id="examples-for-security-analysis-at-feature-level">
 <h2>Examples for Security Analysis at feature level<a class="headerlink" href="#examples-for-security-analysis-at-feature-level" title="Link to this heading">#</a></h2>
-<p>The security analysis shall be used to analyze whether the security goals of a feature can be compromised. This could be an unauthorized tranimission of a control message between two components of feature, for example due to missing authentication or insufficient access control.</p>
+<p>The security analysis shall be used to analyze whether the security requirements of a feature can be compromised. This could be an unauthorized transmission of a control message between two components of feature, for example due to missing authentication or insufficient access control.</p>
 </section>
 <section id="examples-for-security-analysis-at-component-level">
 <h2>Examples for Security Analysis at component level<a class="headerlink" href="#examples-for-security-analysis-at-component-level" title="Link to this heading">#</a></h2>
 <p>The security analysis shall be used to analyze whether the vulnerabilities within the component can be exploited. This could be unintended privilege escalation between two sub-components, allowing unauthorized access to sensitive data or security-critical functions.</p>
+</section>
+<section id="scope-of-the-threat-analysis">
+<span id="security-analysis-scope"></span><h2>Scope of the threat analysis<a class="headerlink" href="#scope-of-the-threat-analysis" title="Link to this heading">#</a></h2>
+<p>The platform is developed out of context and has no item. Damage scenarios, impact ratings, risk values and risk
+treatment decisions depend on the item and are not part of the security analysis on platform, feature and component
+level (see <a class="reference internal" href="../../process_management/process_management_workproducts.html#wp__tailoring_work_products" title="wp__tailoring_work_products"><em class="xref need">Tailoring Document Work Pro...</em></a> and <a class="reference internal" href="#gd_guidl__security_analysis_tailored" title="gd_guidl__security_analysis_tailored"><em class="xref need">Security Analysis Tailored</em></a>). The security analysis
+is based on the out-of-context assumptions documented in the <a class="reference internal" href="../../security_management/security_management_workproducts.html#wp__platform_security_manual" title="wp__platform_security_manual"><em class="xref need">Platform Security Manual</em></a>.</p>
+<p>The following activities are performed and recorded for each threat scenario:</p>
+<ul class="simple">
+<li><p>Asset identification: the assets with their cybersecurity properties are identified. The properties named by
+ISO/SAE 21434 are confidentiality, integrity and availability; authenticity, authorization and non-repudiation
+shall be considered as well.</p></li>
+<li><p>Threat scenario identification: the threat scenarios that compromise the cybersecurity properties of the assets are
+identified. STRIDE (<a class="reference internal" href="security_analysis_threat_models_guideline.html#gd_guidl__threat_models_stride" title="gd_guidl__threat_models_stride"><em class="xref need">STRIDE Threat Model</em></a>) can be used to elicit threat scenarios; it does not
+replace the attack path analysis or the attack feasibility rating.</p></li>
+<li><p>Attack path analysis: the attack paths that can realize the threat scenario are identified.</p></li>
+<li><p>Attack feasibility rating: the attack feasibility of each attack path is rated high, medium, low or very low with
+the attack potential-based approach (elapsed time, specialist expertise, knowledge of the item or component, window
+of opportunity, equipment). The rationale of the rating is recorded.</p></li>
+</ul>
+<p>Security requirements or security controls identified from a threat scenario, and assumptions of use, are recorded as
+outputs of the analysis. They are not risk treatment decisions.</p>
+<div class="need_container docutils container" id="SNCB-9161d801">
+<div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_gd_guidl table" id="gd_guidl__security_analysis_tailored">
+<tbody>
+<tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
+<div class="line"><span><span class="needs_title"><span class="needs_data">Security Analysis Tailored</span></span></span></div>
+</div>
+</td>
+<td class="head_center" colspan="2"><div class="needs_head line-block">
+<div class="line"><span><span class="needs_status"><span class="needs_label">status: </span><span class="needs_data">valid</span></span></span></div>
+<div class="line"><span></span></div>
+<div class="line"><span></span></div>
+</div>
+</td>
+<td class="head_right" colspan="2"><div class="needs_head_right line-block">
+<div class="line"><span><span class="needs needs_collapse" id="target__show__meta"><span class="needs collapsed"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-down-circle"><circle cx="12" cy="12" r="10"></circle><polyline points="8 12 12 16 16 12"></polyline><line x1="12" y1="8" x2="12" y2="16"></line></svg></span><span class="needs visible collapse_is_hidden"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-right-circle"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg></span></span></span></div>
+</div>
+</td>
+</tr>
+<tr class="meta row-even"><td class="meta" colspan="3"><div class="needs_meta_left line-block">
+<div class="line"><span><span><div class="line"><span class="needs_tags"><span class="needs_label">tags: </span><span class="needs_data_container"><span class="needs_data">security_analysis</span></span></span></div>
+<div class="line"><span class="needs_bazel_module"><span class="needs_label">bazel_module: </span><span class="needs_data">score_process_description</span></span></div>
+<div class="line"><span class="needs_version"><span class="needs_label">version: </span>1</span></div>
+</span></span></div>
+<div class="line"><span><div class="line">complies: <span class="complies"><span><a class="reference internal" href="../../../standards/isosae21434/isosae21434.html#std_req__isosae21434__assessment_15821" title="gd_guidl__security_analysis_tailored">std_req__isosae21434__assessment_15821</a>, <a class="reference internal" href="../../../standards/isosae21434/isosae21434.html#std_req__isosae21434__assessment_15822" title="gd_guidl__security_analysis_tailored">std_req__isosae21434__assessment_15822</a>, <a class="reference internal" href="../../../standards/isosae21434/isosae21434.html#std_req__isosae21434__assessment_15921" title="gd_guidl__security_analysis_tailored">std_req__isosae21434__assessment_15921</a></span></span></div>
+</span></div>
+</div>
+</td>
+<td class="meta" colspan="3"></td>
+</tr>
+<tr class="content row-odd"><td class="content" colspan="6"><p>This part of the guideline links to all the requirements which are not fulfilled by the
+security analysis process. Make sure these are tailored out in the safety/security/quality plans
+for your project (documented in the PMP). Reasoning given below must be confirmed there.</p>
+<p>The reasoning is:</p>
+<ul class="simple">
+<li><p>for “assessment” standard requirements 15821 and 15822 (ISO/SAE 21434 clause 15.8, risk value determination)
+and 15921 (clause 15.9, risk treatment decision): No risk values and no risk treatment decisions, as there is
+no item and therefore no damage scenarios and impact ratings; these are determined by the system integrator</p></li>
+</ul>
+</td>
+</tr>
+<tr class="footer row-even"><td class="footer_left" colspan="2"><div class="needs_footer_left line-block">
+<div class="line"><span><span class="needs-id"><a class="reference internal" href="#gd_guidl__security_analysis_tailored" title="gd_guidl__security_analysis_tailored">gd_guidl__security_analysis_tailored</a></span></span></div>
+</div>
+</td>
+<td class="footer" colspan="2"><div class="needs_footer line-block">
+<div class="line"><span><span class="needs_type_name"><span class="needs_data">Process Guideline</span></span></span></div>
+</div>
+</td>
+<td class="footer_right" colspan="2"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </section>
 </section>
 
@@ -885,6 +961,7 @@ updated accordingly. Therefore all necessary steps have to be repeated.</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#examples-for-security-analysis-at-feature-level">Examples for Security Analysis at feature level</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#examples-for-security-analysis-at-component-level">Examples for Security Analysis at component level</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#scope-of-the-threat-analysis">Scope of the threat analysis</a></li>
 </ul>
   </nav></div>
 
