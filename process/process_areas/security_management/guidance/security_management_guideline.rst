@@ -134,10 +134,14 @@ Security Management Guideline
    Any unspecified functions, such as code for debugging or instrumentation, must either be deactivated
    or removed prior to release, unless their presence does not affect security compliance.
 
-   **Scheduling of Reviews, Audit and Assessment:**
+   **Formal Security Reviews and Security Audit:**
 
-   Scheduling is done in the same way as for all work products definition by issues.
-   The respective work products are :need:`wp__fdr_reports_security`,  and  :need:`wp__audit_report_security`
+   No formal security reviews (:need:`wp__fdr_reports_security`) and no security audit
+   (:need:`wp__audit_report_security`) are planned, see :need:`gd_guidl__security_tailored`.
+
+   **Cybersecurity Assessment:**
+
+   No cybersecurity assessment is planned, see :need:`gd_guidl__security_tailored`.
 
 
    **Planning of Security Analyses:**
@@ -196,8 +200,35 @@ Security Management Guideline
    :complies: std_req__isosae21434__prj_management_6471[version==1]
 
    The Security Package shall be generated progressively and automatically compiling the work products.
-   One of the checks to perform on the platform safety package is to check completeness of the
+   One of the checks to perform on the platform security package is to check completeness of the
    process compliance to standards, which can be seen from standard linkage charts in :ref:`external_standards`.
+
+.. gd_guidl:: Security Mgt Tailored
+   :id: gd_guidl__security_tailored
+   :status: valid
+   :version: 1
+   :complies: std_req__isosae21434__prj_management_6481[version==1],
+              std_req__isosae21434__prj_management_6482[version==1],
+              std_req__isosae21434__prj_management_6483[version==1],
+              std_req__isosae21434__prj_management_6484[version==1],
+              std_req__isosae21434__prj_management_6485[version==1],
+              std_req__isosae21434__prj_management_6486[version==1],
+              std_req__isosae21434__prj_management_6487[version==1],
+              std_req__isosae21434__prj_management_6488[version==1],
+              std_req__isosae21434__prj_management_6489[version==1]
+
+   This part of the guideline links to all the requirements which are not fulfilled by the
+   security management process. Make sure these are tailored out in the safety/security/quality plans
+   for your project (documented in the PMP). Reasoning given below must be confirmed there.
+
+   The reasoning is:
+
+   - for "prj_management" standard requirements 6481 to 6489 (ISO/SAE 21434 clause 6.4.8, cybersecurity assessment): No cybersecurity assessment planned, as also no finalized cybersecurity case is planned
+   - for the formal security reviews (:need:`wf__p_formal_security_rv`, :need:`wp__fdr_reports_security`): No formal security reviews planned. ISO/SAE 21434 does not require them; the security work products are approved as defined in their workflows
+   - for the security audit (:need:`wf__p_fs_audit_security`, :need:`wp__audit_report_security`): No separate security audit planned. The ISO/SAE 21434 cybersecurity audit
+     is an organizational audit; its report (:need:`std_wp__isosae21434__org_management_555`) is provided by
+     :need:`wp__process_strategy` and :need:`wp__process_description`, with audits supported by
+     :need:`rl__security_external_auditor` (see :need:`doc_concept__process_management`)
 
 .. needextend:: "c.this_doc()"
    :+tags: security_management

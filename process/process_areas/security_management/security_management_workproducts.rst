@@ -22,8 +22,7 @@ Security Management Work Products
    :complies: std_wp__isosae21434__prj_management_651[version==1],
               std_wp__isosae21434__maintenance_13331[version==1],
               std_wp__isosae21434__continual_8331[version==1],
-              std_wp__isosae21434__continual_8332[version==1],
-              std_wp__isosae21434__prj_management_653[version==1]
+              std_wp__isosae21434__continual_8332[version==1]
 
    Plan to manage and guide the execution of the security activities of a project including dates, milestones, tasks, deliverables, responsibilities (including the Security Manager appointment)  and resources.
 
@@ -81,26 +80,19 @@ Security Management Work Products
    :status: valid
    :version: 1
    :tags: doc_lifecycle_model_2
-   :complies: std_wp__isosae21434__prj_management_654[version==1]
 
    Review that a work product provides sufficient and convincing evidence of their contribution to the achievement of security considering the corresponding objectives and requirements of ISO SAE 21434.
 
-   Will contain formal review report for Security Plan, Security Package and Security Analyses.
-
-   For the different review checklist see here:
-     - Review checklist for Security Plans: :need:`doc__platform_name_security_plan_fdr` and `Module Security Plan Formal Review Checklist <https://eclipse-score.github.io/module_template/main/module/security_mgt/module_security_plan_fdr.html>`__
-     - Review checklist for Security Packages: :need:`doc__platform_name_security_package_fdr` and `Module Security Package Formal Review Checklist <https://eclipse-score.github.io/module_template/main/module/security_mgt/module_security_package_fdr.html>`__
-     - Review checklist for Security Analyses: :need:`doc__platform_name_security_analysis_fdr`
+   Currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workproduct:: Process Security Audit Report
    :id: wp__audit_report_security
    :status: valid
    :version: 1
    :tags: doc_lifecycle_model_2
-   :complies: std_wp__isosae21434__org_management_555[version==1]
 
    Examination of an implemented process with regard to the process objectives and that those match the ISO SAE 21434.
-   (Currently tailored out, needs discussion)
+   Currently tailored out, see :need:`gd_guidl__security_tailored`.
 
 .. workproduct:: Platform Security Manual
    :id: wp__platform_security_manual
