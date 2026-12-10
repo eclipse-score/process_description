@@ -636,7 +636,7 @@
                   
   <section id="concept-description">
 <h1>Concept Description<a class="headerlink" href="#concept-description" title="Link to this heading">#</a></h1>
-<div class="need_container docutils container" id="SNCB-d0f60ecc">
+<div class="need_container docutils container" id="SNCB-9af47c48">
 <div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_doc_concept table" id="doc_concept__rel_process">
 <tbody>
 <tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
@@ -657,9 +657,9 @@
 <tr class="meta row-even"><td class="meta" colspan="3"><div class="needs_meta_left line-block">
 <div class="line"><span><span><div class="line"><span class="needs_tags"><span class="needs_label">tags: </span><span class="needs_data_container"><span class="needs_data">release_management</span></span></span></div>
 <div class="line"><span class="needs_bazel_module"><span class="needs_label">bazel_module: </span><span class="needs_data">score_process_description</span></span></div>
-<div class="line"><span class="needs_version"><span class="needs_label">version: </span>1</span></div>
+<div class="line"><span class="needs_version"><span class="needs_label">version: </span>2</span></div>
 </span></span></div>
-<div class="line"><span><div class="line">relates to: <span class="has"><span><a class="reference internal" href="release_workflow.html#wf__rel_mod_rel_note" title="doc_concept__rel_process">wf__rel_mod_rel_note</a>, <a class="reference internal" href="release_workflow.html#wf__rel_mod_rel_plan" title="doc_concept__rel_process">wf__rel_mod_rel_plan</a>, <a class="reference internal" href="release_workflow.html#wf__rel_mod_user_manual" title="doc_concept__rel_process">wf__rel_mod_user_manual</a>, <a class="reference internal" href="release_workflow.html#wf__rel_plat_rel_plan" title="doc_concept__rel_process">wf__rel_plat_rel_plan</a>, <a class="reference internal" href="release_workflow.html#wf__rel_platform_handbook" title="doc_concept__rel_process">wf__rel_platform_handbook</a>, <a class="reference internal" href="release_workflow.html#wf__rel_platform_rel_note" title="doc_concept__rel_process">wf__rel_platform_rel_note</a>, <a class="reference internal" href="release_workflow.html#wf__vy_ap_modrelease" title="doc_concept__rel_process">wf__vy_ap_modrelease</a>, <a class="reference internal" href="release_workflow.html#wf__vy_ap_pltrelease" title="doc_concept__rel_process">wf__vy_ap_pltrelease</a></span></span></div>
+<div class="line"><span><div class="line">relates to: <span class="has"><span><a class="reference internal" href="release_workflow.html#wf__rel_mod_rel_note" title="doc_concept__rel_process">wf__rel_mod_rel_note</a>, <a class="reference internal" href="release_workflow.html#wf__rel_mod_rel_plan" title="doc_concept__rel_process">wf__rel_mod_rel_plan</a>, <a class="reference internal" href="release_workflow.html#wf__rel_mod_user_manual" title="doc_concept__rel_process">wf__rel_mod_user_manual</a>, <a class="reference internal" href="release_workflow.html#wf__rel_plat_rel_plan" title="doc_concept__rel_process">wf__rel_plat_rel_plan</a>, <a class="reference internal" href="release_workflow.html#wf__rel_platform_handbook" title="doc_concept__rel_process">wf__rel_platform_handbook</a>, <a class="reference internal" href="release_workflow.html#wf__rel_platform_rel_note" title="doc_concept__rel_process">wf__rel_platform_rel_note</a>, <a class="reference internal" href="release_workflow.html#wf__rel_yank_module_version" title="doc_concept__rel_process">wf__rel_yank_module_version</a>, <a class="reference internal" href="release_workflow.html#wf__vy_ap_modrelease" title="doc_concept__rel_process">wf__vy_ap_modrelease</a>, <a class="reference internal" href="release_workflow.html#wf__vy_ap_pltrelease" title="doc_concept__rel_process">wf__vy_ap_pltrelease</a></span></span></div>
 </span></div>
 </div>
 </td>
@@ -784,6 +784,13 @@ Only released software modules can be included into a platform release.</p>
 </li>
 </ol>
 </section>
+<section id="yanking-module-versions">
+<h3>Yanking Module Versions<a class="headerlink" href="#yanking-module-versions" title="Link to this heading">#</a></h3>
+<p>A module version in the project’s module registry may be yanked in response to a serious bug or
+security vulnerability. Yanking can break downstream builds, so the decision requires prior
+agreement by the <a class="reference internal" href="../../roles/index.html#rl__project_lead" title="rl__project_lead"><em class="xref need">Project Lead</em></a>, and all parties must be informed.</p>
+<p>The procedure is described in <a class="reference internal" href="guidance/release_guideline.html#yanking-module-versions"><span class="std std-ref">Yanking Module Versions</span></a>.</p>
+</section>
 <section id="branching-strategy">
 <h3>Branching Strategy<a class="headerlink" href="#branching-strategy" title="Link to this heading">#</a></h3>
 <p>Branches:</p>
@@ -855,6 +862,7 @@ Only released software modules can be included into a platform release.</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#platform-release">Platform Release</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#module-release-plan">Module Release Plan</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#module-release">Module Release</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#yanking-module-versions">Yanking Module Versions</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#branching-strategy">Branching Strategy</a></li>
 </ul>
 </li>
