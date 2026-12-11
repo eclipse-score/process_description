@@ -151,15 +151,16 @@ In case an existing test case is failing due to regression in the CI, the PR aut
 Test case results are also documented in the :need:`wp__verification_platform_ver_report` and
 :need:`wp__verification_module_ver_report`.
 
-Reporting of not executed or skipped test cases
------------------------------------------------
+Reporting of failed, not executed or skipped test cases
+-------------------------------------------------------
 
 In case a test case is not executed or skipped, a rationale has to be provided in the release notes
 if the test case is linked to a requirement. A skipped or non-executed test case does not count towards
 requirement coverage, as only executed and passed test cases can be counted for the coverage of a requirement.
 
-Skipped or not executed test cases are also documented in the :need:`wp__verification_platform_ver_report` and
-:need:`wp__verification_module_ver_report`.
+Failed, skipped or not executed test cases are also documented in the :need:`wp__verification_platform_ver_report` and
+:need:`wp__verification_module_ver_report`. For each of them the report states the rationale and, where a problem
+causes the failure or the skip, links the problem report that tracks it (see :need:`wf__problem_create_pr`).
 
 Reuse of existing test cases
 ----------------------------
