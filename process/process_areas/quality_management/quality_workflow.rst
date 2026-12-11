@@ -41,12 +41,24 @@ For a detailed explanation of workflows and their role within the process model,
    :responsible: rl__quality_manager[version==1]
    :approved_by: rl__project_lead[version==1]
    :supported_by: rl__safety_manager[version==1], rl__security_manager[version==1]
-   :input: wp__qms_plan[version==1], wp__process_description[version==1]
-   :output: wp__process_impr_report[version==1]
-   :contains: gd_guidl__qlm_plan_definitions[version==1], gd_chklst__review_checklist[version==1]
+   :input: wp__qms_plan[version==1], wp__process_description[version==1], wp__platform_mgmt[version==1],
+           wp__issue_track_system[version==1], wp__qms_report[version==1]
+   :output: wp__platform_process_audit_report[version==1]
+   :contains: gd_guidl__qlm_plan_definitions[version==1], gd_chklst__qlm_platform_process_audit[version==1],
+              gd_chklst__review_checklist[version==1], gd_temp__qlm_platform_process_audit_report[version==1]
    :has: doc_concept__quality_process[version==1], doc_getstrt__quality_process[version==1]
 
    | The project/platform processes are audited.
+   | The audit checks whether the processes are executed as described in the :need:`wp__process_description`
+   | and planned in the :need:`wp__platform_mgmt`, using the :need:`gd_chklst__qlm_platform_process_audit`:
+   | workflows performed and approved by their roles, process requirements met, required work products
+   | available and valid, and the quality goals of the :need:`wp__qms_plan` reached. The plans themselves are
+   | checked with the :need:`gd_chklst__review_checklist`. The evidence comes from the
+   | :need:`wp__issue_track_system`, the pull requests and the :need:`wp__qms_report`. Every audit checks the
+   | status of the findings of the previous reports. A delta audit covers the changes since the audited baseline
+   | of the previous report it builds on.
+   | The findings are input to :need:`wf__mon_imp_process_description`, which documents the improvements in the
+   | :need:`wp__process_impr_report`.
 
 .. workflow:: Execute Feature Contribution Conformance Checks
    :id: wf__exe_featprocess_conformance_checks
@@ -105,6 +117,7 @@ For a detailed explanation of workflows and their role within the process model,
            wp__platform_sw_release_note[version==1],
            wp__module_sw_release_note[version==1],
            wp__process_impr_report[version==1],
+           wp__platform_process_audit_report[version==1],
            wp__qms_report[version==1],
            wp__verification_platform_ver_report[version==2],
            wp__verification_module_ver_report[version==2],
