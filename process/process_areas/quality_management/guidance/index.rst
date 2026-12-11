@@ -19,6 +19,8 @@ Guidance
    :maxdepth: 1
 
    quality_report_template
+   platform_process_audit_report_template
+   platform_process_audit_checklist
    quality_review_checklist
    quality_plan_guideline
    quality_process_reqs
