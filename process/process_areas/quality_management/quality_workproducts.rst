@@ -45,7 +45,7 @@ Quality Management Work Products
    :status: valid
    :version: 1
    :tags: doc_lifecycle_model_2
-   :complies: std_req__aspice_40__iic-07-04[version==1], std_req__aspice_40__iic-15-13[version==1]
+   :complies: std_req__aspice_40__iic-07-04[version==1]
 
    | Process Improvement Report that describes the improvement with description of:
    | * Description of used methods, assumptions, involved persons, etc.

@@ -49,7 +49,7 @@ Guideline Quality Management Plan
    |
    | **Quality culture:**
    | Quality as well as Safety and Security Culture is planned to grow in the SW platform. This shall be fostered by doing process conformance checks and work product reviews, as well as lessons learned
-   | after each feature development completion and a process audit after each platform/project release. Delta audits allowed based on variation statement.
+   | after each feature development completion and a process audit before each platform/project release approval. Delta audits allowed based on variation statement.
    | The process audit results in the :need:`wp__platform_process_audit_report`. Its findings and the lessons learned are the input for the
    | :need:`wp__process_impr_report`, which is used to improve the processes for the platform/project.
    |
