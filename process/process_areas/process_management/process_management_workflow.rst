@@ -55,13 +55,14 @@ For a detailed explanation of workflows and their role within the process model,
    :responsible: rl__contributor[version==1]
    :approved_by: rl__process_community[version==1]
    :supported_by: rl__safety_external_auditor[version==1], rl__security_external_auditor[version==1], rl__project_lead[version==1]
-   :input: wp__process_description[version==1]
+   :input: wp__process_description[version==1], wp__platform_process_audit_report[version==1]
    :output: wp__process_impr_report[version==1], wp__issue_track_system[version==1]
    :contains: gd_guidl__process_management[version==1], gd_temp__process_workflow[version==1]
    :has: doc_concept__process_management[version==1], doc_getstrt__process_management[version==1]
 
    The process strategy and description implementation is monitored and improvements are
-   triggered, if required.
+   triggered, if required. The findings of the :need:`wp__platform_process_audit_report` are
+   considered.
 
 
 .. needextend:: "c.this_doc()"

@@ -126,10 +126,11 @@ For a detailed explanation of workflows and their role within the process model,
 .. workflow:: Verify/Approve Platform Release
    :id: wf__vy_ap_pltrelease
    :status: valid
-   :version: 2
+   :version: 3
    :responsible: rl__release_team[version==1]
    :approved_by: rl__project_lead[version==1], rl__quality_manager[version==1]
-   :input: wp__qms_plan[version==1], wp__platform_sw_release_plan[version==1], wp__qms_report[version==1], wp__verification_platform_ver_report[version==2]
+   :input: wp__qms_plan[version==1], wp__platform_sw_release_plan[version==1], wp__qms_report[version==1], wp__verification_platform_ver_report[version==2],
+           wp__platform_process_audit_report[version==1]
    :output: wp__platform_sw_release_note[version==1]
    :contains: gd_guidl__qlm_plan_definitions[version==1],
               gd_chklst__review_checklist[version==1],
@@ -145,6 +146,8 @@ For a detailed explanation of workflows and their role within the process model,
      been performed, as documented in :need:`wp__qms_report`, and that the required work product reviews
      (:need:`wf__exe_wp_review`) have been completed and passed, as documented in
      :need:`wp__verification_platform_ver_report`.
+   | It also confirms that the platform process audit (:need:`wf__exe_pltprocess_audit`) has been performed and
+     has no finding that blocks the release, as documented in :need:`wp__platform_process_audit_report`.
 
 
 .. workflow:: Agree and Communicate Module Version Yank

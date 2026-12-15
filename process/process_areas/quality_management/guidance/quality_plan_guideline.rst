@@ -49,8 +49,9 @@ Guideline Quality Management Plan
    |
    | **Quality culture:**
    | Quality as well as Safety and Security Culture is planned to grow in the SW platform. This shall be fostered by doing process conformance checks and work product reviews, as well as lessons learned
-   | after each feature development completion and a process audit after each platform/project release. Delta audits allowed based on variation statement.
-   | The main outcome is the :need:`wp__process_impr_report`, which is used to improve the processes for the platform/project.
+   | after each feature development completion and a process audit before each platform/project release approval. Delta audits allowed based on variation statement.
+   | The process audit results in the :need:`wp__platform_process_audit_report`. Its findings and the lessons learned are the input for the
+   | :need:`wp__process_impr_report`, which is used to improve the processes for the platform/project.
    |
    | **Quality Management:**
    | ASPICE 4.0 standard is selected for quality management. Processes will always link to the :ref:`standard_iso26262` standard, :ref:`standard_isopas8926` standard, :ref:`standard_isosae21434` and to the `ASPICE 4.0 <https://eclipse-score.github.io/process_description/main/standards/aspice_40/aspice.html>`_ standard.
