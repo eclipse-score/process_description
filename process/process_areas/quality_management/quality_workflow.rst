@@ -37,12 +37,13 @@ For a detailed explanation of workflows and their role within the process model,
 .. workflow:: Execute Platform Process Audit
    :id: wf__exe_pltprocess_audit
    :status: valid
-   :version: 1
+   :version: 2
    :responsible: rl__quality_manager[version==1]
    :approved_by: rl__project_lead[version==1]
    :supported_by: rl__safety_manager[version==1], rl__security_manager[version==1]
    :input: wp__qms_plan[version==1], wp__process_description[version==1], wp__platform_mgmt[version==1],
-           wp__issue_track_system[version==1], wp__qms_report[version==1]
+           wp__issue_track_system[version==1], wp__qms_report[version==1],
+           wp__platform_sw_release_note[version==1]
    :output: wp__platform_process_audit_report[version==1]
    :contains: gd_guidl__qlm_plan_definitions[version==1], gd_chklst__qlm_platform_process_audit[version==1],
               gd_chklst__review_checklist[version==1], gd_temp__qlm_platform_process_audit_report[version==1]
