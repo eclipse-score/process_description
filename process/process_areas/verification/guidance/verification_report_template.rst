@@ -34,7 +34,6 @@ Verification Report Templates
                std_req__iso26262__support_12422[version==1],
                std_req__iso26262__support_12424[version==1],
                std_req__iso26262__support_12425[version==1],
-               std_req__iso26262__support_1243[version==1],
                std_req__iso26262__analysis_749[version==1],
                std_req__iso26262__analysis_848[version==1],
                std_req__aspice_40__SWE-4-BP3[version==1],

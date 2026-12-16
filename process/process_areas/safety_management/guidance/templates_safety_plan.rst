@@ -41,7 +41,6 @@ Safety Planning Templates
               std_req__iso26262__management_6469[version==1],
               std_req__iso26262__support_12424[version==1],
               std_req__iso26262__support_12425[version==1],
-              std_req__iso26262__support_1243[version==1],
               std_req__isopas8926__44341[version==1],
               std_req__isopas8926__44342[version==1],
               std_req__isopas8926__44611[version==1],

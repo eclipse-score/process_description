@@ -107,12 +107,11 @@ Module
 .. workproduct:: Module Verification Report
    :id: wp__verification_module_ver_report
    :status: valid
-   :version: 2
+   :version: 3
    :tags: doc_lifecycle_model_2
    :complies: std_wp__iso26262__software_952[version==1],
               std_wp__iso26262__software_1053[version==1],
               std_wp__iso26262__support_953[version==1],
-              std_wp__iso26262__support_1253[version==1],
               std_wp__iso26262__analysis_752[version==1],
               std_wp__iso26262__analysis_852[version==1],
               std_wp__iso26262__support_1252[version==1],
@@ -132,7 +131,6 @@ Module
    - DFA Report containing the list of performed Dependent Failure Analysis with identified mitigations
    - FMEA Report containing the list of performed Failure Mode and Effects Analysis on component and feature level
    - Safety Analysis Report containing the list of the performed component Safety Analysis with identified mitigations
-   - Software component qualification verification report
    - Test result per test case from
      :need:`wp__verification_sw_unit_test` and :need:`wp__verification_comp_int_test`
      with status passed/failed/not_run as a summary
@@ -143,7 +141,7 @@ Module
    - Reports from manual Requirements, Architecture, and Implementation Inspection Checklists (applies to ASIL related artifacts)
    - Structural Coverage (C0 and C1, from unit testing on host) per unit
 
-   It also serves as SW Component Qualification Verification Report for pre-existing Open Source
+   It also serves as SW Component Qualification Report for pre-existing Open Source
    Projects developed and maintained outside of the project to which this process is applied to.
    It is also described in the :need:`gd_temp__mod_ver_report` as a dedicated section.
 

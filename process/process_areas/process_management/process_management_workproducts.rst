@@ -117,6 +117,7 @@ Here only project specific work products are listed, which are generic for the p
               std_wp__iso26262__support_553[version==1],
               std_wp__iso26262__support_554[version==1],
               std_wp__iso26262__support_555[version==1],
+              std_wp__iso26262__support_1253[version==1],
               std_wp__iso26262__support_1351[version==1],
               std_wp__iso26262__support_1352[version==1],
               std_wp__iso26262__support_1353[version==1],

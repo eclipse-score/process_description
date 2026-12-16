@@ -234,8 +234,9 @@ Tailoring
 .. gd_guidl:: Safety Mgt Tailored
    :id: gd_guidl__saf_tailored
    :status: valid
-   :version: 1
+   :version: 2
    :complies: std_req__iso26262__support_12423[version==1],
+              std_req__iso26262__support_1243[version==1],
               std_req__iso26262__management_6453[version==1],
               std_req__iso26262__management_6454[version==1],
               std_req__iso26262__management_6456[version==1],
@@ -265,8 +266,8 @@ Tailoring
 
    The reasoning is:
 
-   - for "support" standard requirements: The requirement is not applicable for an ASIL_B process
-   - for "management" standard requirements: 6453 - not proven in use argument, 6454 - no HW part of SW platform, 6456 - no confidence in use, 64610 - no distributed development
+   - for "support" standard requirements: 12423 - the requirement is not applicable for an ASIL_B process, 1243 - qualification suitability needs to be checked by the user of the component
+   - for "management" standard requirements: 6453 - no proven in use argument, 6454 - no HW part of SW platform, 6456 - no confidence in use, 64610 - no distributed development
    - for "management" standard requirements 6410*: No confirmation reviews planned, formal documentation reviews are done as a verification of the work products content
    - for "management" standard requirements 6412*: No assessment planned, as also no finalized safety case is planned
 
