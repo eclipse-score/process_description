@@ -16,6 +16,10 @@
     "url": "https://eclipse-score.github.io/process_description/pr-921/"
   },
   {
+    "version": "pr-922",
+    "url": "https://eclipse-score.github.io/process_description/pr-922/"
+  },
+  {
     "version": "v2.0.1",
     "url": "https://eclipse-score.github.io/process_description/v2.0.1/"
   },
@@ -66,9 +70,5 @@
   {
     "version": "v2.3.2",
     "url": "https://eclipse-score.github.io/process_description/v2.3.2/"
-  },
-  {
-    "version": "pr-922",
-    "url": "https://eclipse-score.github.io/process_description/pr-922/"
   }
 ]
