@@ -226,6 +226,8 @@ Software Component Qualification
 
 The qualification of pre-existing software (e.g. Open Source project) developed and maintained outside of the project scope,
 requires various verification efforts to guarantee the quality matches the expectations of the project.
+Note that this does not include that the SW components functions are confirmed to cover its use case
+within the system. This should be delegated to the user (see :need:`gd_guidl__saf_tailored`).
 
 Existing requirements, specifications and documentation can be used to fill traceability gaps.
 Existing test cases can be re-used and need to be linked against :need:`wp__requirements_comp` maintained within this project.
