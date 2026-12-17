@@ -171,7 +171,7 @@ Process Requirements
     :status: valid
     :version: 1
     :tags: prio_1_automation, verification
-    :satisfies: wf__verification_mod_ver_report[version==1]
+    :satisfies: wf__verification_mod_ver_report[version==2]
     :complies:
 
     The tool automation shall automatically generate the Verification reports.
@@ -185,7 +185,7 @@ Process Requirements
     :status: valid
     :version: 1
     :tags: prio_1_automation, verification
-    :satisfies: wf__verification_mod_ver_report[version==1]
+    :satisfies: wf__verification_mod_ver_report[version==2]
     :complies:
 
     The tool automation shall automatically archive the Verification reports for releases.

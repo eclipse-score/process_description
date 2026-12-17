@@ -107,7 +107,7 @@ For a detailed explanation of workflows and their role within the process model,
            wp__process_impr_report[version==1],
            wp__qms_report[version==1],
            wp__verification_platform_ver_report[version==2],
-           wp__verification_module_ver_report[version==2],
+           wp__verification_module_ver_report[version==3],
            wp__training_path[version==1]
    :output: wp__issue_track_system[version==1]
    :contains: gd_guidl__qlm_plan_definitions[version==1], gd_chklst__review_checklist[version==1], gd_req__quality_report[version==1]

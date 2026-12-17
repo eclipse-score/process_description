@@ -234,7 +234,7 @@ For a detailed explanation of workflows and their role within the process model,
 .. workflow:: Create Module Verification Report
    :id: wf__verification_mod_ver_report
    :status: valid
-   :version: 1
+   :version: 2
    :tags: verification
    :responsible: rl__committer[version==1], rl__testing_community[version==1]
    :approved_by: rl__project_lead[version==1]
@@ -252,7 +252,7 @@ For a detailed explanation of workflows and their role within the process model,
            wp__requirements_inspect[version==1],
            wp__verification_comp_int_test[version==1],
            wp__verification_sw_unit_test[version==1]
-   :output: wp__verification_module_ver_report[version==2]
+   :output: wp__verification_module_ver_report[version==3]
    :contains: gd_temp__mod_ver_report[version==1]
    :has: doc_concept__verification_process[version==1], doc_getstrt__verification_process[version==1]
 
@@ -263,7 +263,7 @@ For a detailed explanation of workflows and their role within the process model,
    defined in the :need:`wp__verification_plan`.
 
    In case of externally provided pre-existing software maintained outside of the project,
-   the Module Verification Report also applies as documentation for the Qualification Verification
+   the Module Verification Report also applies as documentation for the Qualification
    Report. The respective component(s) are verified with the same methods and deviation techniques
    as mentioned in the :need:`wp__verification_plan`. The report will be filled by the :need:`rl__committer`
    responsible for integration of the external component and will get support by the :need:`rl__contributor`
